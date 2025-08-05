@@ -1,24 +1,24 @@
 # Task 2: Data Visualization and Storytelling
 
-# Objective:
+# Objective
 To create a compelling visual story using Tableau and a sales-related dataset.
 
-# Dataset:
-- Dataset Used: Netflix Titles Dataset
+# Dataset
+- **Netflix Titles Dataset**
 
-# Tools Used:
+# Tools Used
 - Tableau Public
 - Microsoft Word
 
-# Deliverables:
+# Deliverables
 - A dashboard with four key visualizations
 - A Word document containing screenshots and descriptions
 
-# Insights:
+# Key Insights
 - Comparison of Movies vs TV Shows
-- Top countries contributing to content
-- Year-wise addition of content
+- Top contributing countries
+- Year-wise content additions
 - Distribution by release year
 
-# Outcome:
-This project helped me understand how to build dashboards, choose the right charts, and derive business insights from visual data.
+## Outcome
+This project helped me understand how to build interactive dashboards, select effective chart types, and extract meaningful business insights from visual data.
